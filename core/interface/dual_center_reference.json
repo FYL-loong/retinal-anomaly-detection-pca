@@ -1,0 +1,48 @@
+{
+  "geometry_version": "dual-center-v1",
+  "reference_sha256": "7aa26e41e13bae3ecaed64ed1dd230e1d778f27ce15d0a4ec1f3ce58d76a1896",
+  "reference_image_id": "IDRiD_261",
+  "reference_exact_copy_id": "IDRiD_28",
+  "reference_shape_hw": [
+    2848,
+    4288
+  ],
+  "source_gt_raw": [
+    [
+      1202.0,
+      1468.0
+    ],
+    [
+      2442.0,
+      1576.0
+    ]
+  ],
+  "landmarks_512": [
+    [
+      143.0820895522388,
+      260.8134328358209
+    ],
+    [
+      291.14179104477614,
+      273.7089552238806
+    ]
+  ],
+  "point_order": [
+    "optic_disc",
+    "fovea"
+  ],
+  "coordinate_convention": "Raw labels interpreted as zero-based pixel centers. x512=(x+left+0.5)*512/side-0.5; y512=(y+top+0.5)*512/side-0.5. top/left are integer symmetric padding.",
+  "label_csv_sha256": {
+    "IDRiD_OD_Center_Training_set.csv": "4261db60aea28f39479d95de030e7804ad42962e25ac848b0490d4b9e54f6ae2",
+    "IDRiD_Fovea_Center_Training_set.csv": "6fcbc51d43e28cf584ae6afa7997ea650b40687a753af72e62dd3282da0989e3"
+  },
+  "identity_evidence": {
+    "exact_reference_copy": "Training c/IDRiD_28.jpg; byte-identical",
+    "labelled_copy": "Training a and b/IDRiD_261.jpg; same retina and pixel geometry, JPEG recoding",
+    "labelled_copy_sha256": "dd7c500a994b0d60f0d4790133ac622023a20ae433f2a5b1d6c9d44a83fea646",
+    "unshifted_rgb_mae": 1.0276968388395102,
+    "unshifted_rgb_psnr_db": 42.640741751104834
+  },
+  "author": "付裕龙",
+  "student_number": "524030910061"
+}

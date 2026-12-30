@@ -1,0 +1,13 @@
+/datasets/local/
+/outputs/
+/输出/
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.log
+~$*
+.DS_Store
+Thumbs.db

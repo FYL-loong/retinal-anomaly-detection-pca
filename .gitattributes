@@ -1,0 +1,5 @@
+* -text
+*.jpg binary
+*.pptx binary
+*.npz binary
+*.pth binary

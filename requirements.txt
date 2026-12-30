@@ -1,0 +1,5 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow==10.4.0
+threadpoolctl==3.5.0
+torch==2.5.1
